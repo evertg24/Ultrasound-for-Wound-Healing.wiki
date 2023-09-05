@@ -1,25 +1,58 @@
-==Welcome to the lab notes wikipage==
+=Welcome to the lab notes wikipage=
 
 ==Formatting wiki==
-look at [https://www.mediawiki.org/wiki/Cheatsheet MediaWiki] for to help learn how to edit/format. 
+look at [https://www.mediawiki.org/wiki/Cheatsheet MediaWiki] for to help learn how to edit/format using MediaWiki. This serves as a collaborative way for us to organize lab notes. Feel free to to add/edit/update whenever you learn something new, that way others can have access. Make new wikipages, write literature summaries/reviews, add websites/tutorials. Do whatever you think would help you and others understand the material :) 
+
+==Brainstorming==
+how to brainstorm..?, what ideas? unanswered questions, leads. Add suggestions. Add concerns. Add stuff to talk about. 
+
+
 
 ==Literature Review==
+catagory 1
 *somebody et al
 **they did that one thing, explains x
+catagory 2
 *somebody else et al
-**she did that other thing
+**they did that other thing
+catagory N
 *that one guy et al
 
 
+==Design Considerations==
+link schematics, ideas, diagnostics, questions, problems, solutions to problems
+
 ==Device Review==
-* AD9833 Waveform Generator
-* AD5254 digital pot
+* [[AD9833 Waveform Generator]] is used for blah blah blah
+* AD5254 digital pot to cook soup
 *ATM3221 BLE w/ powerharvesting 
 *ADG411 ic
 *AD8011 amp
 
 ==Proccedures/Methods==
-*hi
+Using KiCAD
+* Schematics, Blueprints, symbols, Netlist, outputing files, rendering
+*Manufactoring PCB boards in lab
+** using IR or UV laser cutter
+**Acid Etching Proccedure
+*Sodering
+** advice, proccedure, warnings
+Python, c++, arduino ide, 
+*libs, installation, tutorials, concepts. 
+
+
+
+==Proposed schedual==
+When do you roughly plan to be in the lab? 
+*Evert
+**M: 10am-12:30pm , 4pm+
+**T: 10am-12pm, 2pm+
+**W: 10am-11am, 12pm-2:30pm, 4pm+
+**TR: 10am-12pm, 2pm+
+**F: All day except 1pm-2pm. 
+* zebra
+**tomorrow, yesterday
+
 
 
 
