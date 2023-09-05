@@ -37,7 +37,7 @@ Using KiCAD
 **Acid Etching Proccedure
 *Sodering
 ** advice, proccedure, warnings
-Python, c++, arduino ide, 
+Python, c++, arduino ide, git bash, 
 *libs, installation, tutorials, concepts. 
 
 
