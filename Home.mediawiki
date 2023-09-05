@@ -10,13 +10,13 @@ how to brainstorm..?, what ideas? unanswered questions, leads. Add suggestions. 
 
 ==Literature Review==
 catagory 1
-*somebody et al
+*[[somebody et al]], 2018
 **they did that one thing, explains x
 catagory 2
-*somebody else et al
+*somebody else et al, 1901
 **they did that other thing
 catagory N
-*that one guy et al
+*that one guy et al, 1423
 
 
 ==Design Considerations==
