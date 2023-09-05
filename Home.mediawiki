@@ -1,6 +1,26 @@
+==Welcome to the lab notes wikipage==
 
-This is page content.<ref>''LibreOffice For Starters'', First Edition, Flexible Minds, Manchester, 2002, p. 18</ref>
-{{reflist}}
+==Formatting wiki==
+look at [https://www.mediawiki.org/wiki/Cheatsheet MediaWiki] for to help learn how to edit/format. 
+
+==Literature Review==
+*somebody et al
+**they did that one thing, explains x
+*somebody else et al
+**she did that other thing
+*that one guy et al
+
+
+==Device Review==
+* AD9833 Waveform Generator
+* AD5254 digital pot
+*ATM3221 BLE w/ powerharvesting 
+*ADG411 ic
+*AD8011 amp
+
+==Proccedures/Methods==
+*hi
+
 
 
 
